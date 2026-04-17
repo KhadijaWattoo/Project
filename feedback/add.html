@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Feedback</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="navbar">
+    <h2>Project</h2>
+    <div class="nav-links">
+        <a href="../index.html">Login</a>
+        <a href="../register.html">Register</a>
+        <a href="../admin.html">Admin</a>
+
+        <a href="../category/add.html">Category Add</a>
+        <a href="../category/view.html">Category View</a>
+        <a href="../category/update.html">Category Update</a>
+
+        <a href="../complaint/add.html">Complaint Add</a>
+        <a href="../complaint/view.html">Complaint View</a>
+        <a href="../complaint/update.html">Complaint Update</a>
+
+        <a href="../complaint history/history.html">Complaint History</a>
+
+        <a href="../feedback/add.html">Feedback Add</a>
+        <a href="../feedback/view.html">Feedback View</a>
+
+        <a href="../staff/add.html">Staff Add</a>
+        <a href="../staff/view.html">Staff View</a>
+        <a href="../staff/update.html">Staff Update</a>
+    </div>
+</div>
+ 
+ 
+
+<div class="container">
+    <h2>Add Feedback</h2>
+
+    <form id="feedbackForm">
+        <div class="form-group">
+            <label>Residence Name</label>
+            <input type="text" id="residence" required>
+        </div>
+
+        <div class="form-group">
+            <label>Complaint No</label>
+            <input type="text" id="complaintNo" required>
+        </div>
+
+        <div class="form-group">
+            <label>Feedback</label>
+            <textarea id="feedback" rows="4" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Rating</label>
+            <select id="rating" required>
+                <option value="">Select Rating</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
